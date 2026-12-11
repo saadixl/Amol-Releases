@@ -39,6 +39,7 @@ brings smaller updates.
 
 ## Versions
 
+- [1.10.7](1.10.7/RELEASE_NOTES.md) — 2026-12-11
 - [1.10.6](1.10.6/RELEASE_NOTES.md) — 2026-12-11
 - [1.10.5](1.10.5/RELEASE_NOTES.md) — 2026-12-11
 - [1.10.4](1.10.4/RELEASE_NOTES.md) — 2026-12-11
